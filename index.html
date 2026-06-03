@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lyxane C Ganir | IT Student & Software Developer Digital Portfolio. Dedicated to building robust software systems, databases, and secure networks.">
+  
+  <title>Lyxane C Ganir | Digital Portfolio</title>
+  
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23022c22'/><circle cx='50' cy='50' r='30' fill='none' stroke='%2310b981' stroke-width='8'/></svg>">
+  
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader-wrapper">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span>L</span>
+        <span>C</span>
+        <span>G</span>
+      </div>
+      <div class="loader-line-container">
+        <div class="loader-line"></div>
+      </div>
+      <p class="loader-text">Initializing Secure Workspace...</p>
+    </div>
+  </div>
+
+  <!-- App Wrapper -->
+  <div class="app-container">
+
+    <!-- FLOATING SIDEBAR NAVIGATION (Left Side) -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-glow"></div>
+      
+      <!-- Profile Area -->
+      <div class="profile-section">
+        <div class="profile-avatar-container">
+          <!-- Placeholder Notice: Change path to your own image if desired -->
+          <img src="assets/pro.jpg" alt="Lyxane C Ganir" class="profile-avatar" onerror="this.src='https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=500&auto=format&fit=crop&q=60';">
+          <div class="avatar-glow"></div>
+          <div class="status-dot tooltip" data-tooltip="Available for Opportunities"></div>
+        </div>
+        <h1 class="sidebar-name">Lyxane C. Ganir</h1>
+        <p class="sidebar-tag">IT Student </p>
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#hero" class="nav-link active" id="nav-hero"><i class="fa-solid fa-terminal"></i> <span>Home</span></a></li>
+          <li><a href="#about" class="nav-link" id="nav-about"><i class="fa-solid fa-circle-user"></i> <span>About Me</span></a></li>
+          <li><a href="#skills" class="nav-link" id="nav-skills"><i class="fa-solid fa-code"></i> <span>Technical Skills</span></a></li>
+          <li><a href="#projects" class="nav-link" id="nav-projects"><i class="fa-solid fa-diagram-project"></i> <span>Featured Projects</span></a></li>
+          <li><a href="#certificates" class="nav-link" id="nav-certificates"><i class="fa-solid fa-award"></i> <span>Certificates</span></a></li>
+          <li><a href="#resume" class="nav-link" id="nav-resume"><i class="fa-solid fa-file-invoice"></i> <span>Resume</span></a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact"><i class="fa-solid fa-envelope"></i> <span>Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- Social Media Icons & Footer -->
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <!-- Placeholder Notice: Replace '#' with your actual links -->
+          <a href="https://github.com" target="_blank" aria-label="GitHub" class="social-icon" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="social-icon" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-icon" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="mailto:lyxane.ganir@gmail.com" aria-label="Email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Lyxane Ganir.<br>All rights reserved.</p>
+      </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <div class="mobile-logo">L. GANIR</div>
+      <button class="mobile-nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- MAIN CONTENT AREA (Right Side) -->
+    <main class="main-content">
+      
+      <!-- HERO SECTION -->
+      <section id="hero" class="hero-section nav-anchor">
+        <div class="hero-bg-animation">
+          <div class="floating-tech-icon icon-1"><i class="fa-brands fa-html5"></i></div>
+          <div class="floating-tech-icon icon-2"><i class="fa-brands fa-css3-alt"></i></div>
+          <div class="floating-tech-icon icon-3"><i class="fa-brands fa-js"></i></div>
+          <div class="floating-tech-icon icon-4"><i class="fa-brands fa-php"></i></div>
+          <div class="floating-tech-icon icon-5"><i class="fa-solid fa-database"></i></div>
+          <div class="floating-tech-icon icon-6"><i class="fa-brands fa-java"></i></div>
+          <div class="floating-tech-icon icon-7"><i class="fa-brands fa-git-alt"></i></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="console-badge">
+            <span class="terminal-prompt">$</span> <span>system_status --active</span>
+          </div>
+          <h2 class="hero-greeting">Hi, my name is</h2>
+          <h3 class="hero-name glow-text">Lyxane C. Ganir</h3>
+          <h4 class="hero-role">
+            I am a <span class="typing-target" id="typing-text">IT Student</span><span class="cursor">&nbsp;</span>
+          </h4>
+          <p class="hero-description">
+            Building robust solutions from database schemas to secure networks. Specializing in Web Development, Networking (CCNA), and Systems Integration, I transform academic concepts into production-ready software architecture.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-layer-group"></i> View Work</a>
+            <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+          </div>
+        </div>
+        
+        <div class="scroll-indicator">
+          <a href="#about" aria-label="Scroll Down">
+            <span class="mouse">
+              <span class="wheel"></span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ABOUT ME SECTION -->
+      <section id="about" class="about-section nav-anchor section-reveal">
+        <div class="section-header">
+          <div class="section-number">01</div>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Personal Information Card -->
+          <div class="about-card personal-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="card-title"><i class="fa-solid fa-user-gear"></i> Profile Overview</h3>
+            <p class="card-description">
+              Currently pursuing a Bachelor of Science in Information Technology (BSIT) at Davao del Norte State College(DNSC). Passionate about writing clean code, building responsive web applications, and designing network infrastructures. Ready to apply technical competency in software engineering and network administration roles.
+            </p>
+            <ul class="personal-details">
+              <li>
+                <span class="detail-label">Status</span>
+                <span class="detail-value status-tag">Available for Internships</span>
+              </li>
+              <li>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Philippines</span>
+              </li>
+              <li>
+                <span class="detail-label">Interests</span>
+                <span class="detail-value">Web Dev, Network Architecture, Databases</span>
+              </li>
+              <li>
+                <span class="detail-label">Languages</span>
+                <span class="detail-value">English, Tagalog</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Career Objective Card -->
+          <div class="about-card objective-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="card-title"><i class="fa-solid fa-bullseye"></i> Career Objective</h3>
+            <p class="card-description">
+              To secure an internship and subsequent junior developer/network associate role where I can contribute academic expertise in MySQL databases, Cisco networks, and PHP/JS development. Seeking to collaborate with cross-functional development teams, enhance system reliability, and continuously adopt cutting-edge enterprise technologies.
+            </p>
+            <div class="tech-quote">
+              <i class="fa-solid fa-quote-left"></i>
+              <span>Technology is best when it brings people together and solves real-world operational challenges.</span>
+            </div>
+          </div>
+
+          <!-- Educational Background Timeline -->
+          <div class="about-card timeline-card glass-card full-width">
+            <div class="card-glow"></div>
+            <h3 class="card-title"><i class="fa-solid fa-graduation-cap"></i> Educational Timeline</h3>
+            <div class="timeline">
+              <!-- Education Item 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023 - Present</div>
+                <div class="timeline-content">
+                  <h4>Bachelor of Science in Information Technology</h4>
+                  <p class="timeline-school">University / College Institution</p>
+                  <p class="timeline-desc">
+                    Specializing in Web Systems, Networking, and Information Management. Maintaining high academic standing with major coursework in Database Administration, Java Development, Web Application Development, and Cisco Networking.
+                  </p>
+                </div>
+              </div>
+              
+              <!-- Education Item 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021 - 2023</div>
+                <div class="timeline-content">
+                  <h4>Senior High School - ICT Strand</h4>
+                  <p class="timeline-school">Secondary Education Institution</p>
+                  <p class="timeline-desc">
+                    Acquired core competencies in Computer Systems Servicing, basic programming foundations (Java/HTML), and hardware troubleshooting. Developed initial interest in software structures.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS DASHBOARD -->
+      <section id="skills" class="skills-section nav-anchor section-reveal">
+        <div class="section-header">
+          <div class="section-number">02</div>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-intro">
+          <p>Proficiencies developed through academic projects, practical laboratory simulations, and self-directed bootcamps.</p>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Category 1: Web Development -->
+          <div class="skills-category-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-globe"></i> Web Development</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML5 / CSS3</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript (ES6+)</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PHP</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Programming -->
+          <div class="skills-category-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-laptop-code"></i> Programming</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java (Core &amp; Swing)</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Object-Oriented Programming (OOP)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Database & Backend -->
+          <div class="skills-category-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-server"></i> Database Systems</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MySQL (Queries &amp; Schema Design)</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Relational Databases &amp; Normalization</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Networking -->
+          <div class="skills-category-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-network-wired"></i> Networking</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Cisco Packet Tracer</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Network Protocols &amp; Subnetting</span>
+                <span class="skill-percentage">82%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="82%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Version Control & Tools -->
+          <div class="skills-category-card glass-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-wrench"></i> Version Control</h3>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git &amp; GitHub Workflow</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="progress-bar-container">
+                <div class="progress-bar" data-progress="90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Circular Skill Indicators (Highlighted Core Metrics) -->
+          <div class="skills-category-card glass-card Circular-gauges-card">
+            <div class="card-glow"></div>
+            <h3 class="category-title"><i class="fa-solid fa-chart-pie"></i> Core Focus Areas</h3>
+            
+            <div class="circular-indicators-container">
+              <!-- Circle 1: Frontend -->
+              <div class="circular-item">
+                <div class="svg-container">
+                  <svg class="radial-svg" width="90" height="90" viewBox="0 0 90 90">
+                    <circle class="radial-bg" cx="45" cy="45" r="36" />
+                    <circle class="radial-progress" cx="45" cy="45" r="36" data-dashoffset="23" stroke-dasharray="226" stroke-dashoffset="226" />
+                  </svg>
+                  <span class="radial-label">90%</span>
+                </div>
+                <span class="radial-title">Frontend</span>
+              </div>
+
+              <!-- Circle 2: Database -->
+              <div class="circular-item">
+                <div class="svg-container">
+                  <svg class="radial-svg" width="90" height="90" viewBox="0 0 90 90">
+                    <circle class="radial-bg" cx="45" cy="45" r="36" />
+                    <circle class="radial-progress" cx="45" cy="45" r="36" data-dashoffset="27" stroke-dasharray="226" stroke-dashoffset="226" />
+                  </svg>
+                  <span class="radial-label">88%</span>
+                </div>
+                <span class="radial-title">Database</span>
+              </div>
+
+              <!-- Circle 3: Routing -->
+              <div class="circular-item">
+                <div class="svg-container">
+                  <svg class="radial-svg" width="90" height="90" viewBox="0 0 90 90">
+                    <circle class="radial-bg" cx="45" cy="45" r="36" />
+                    <circle class="radial-progress" cx="45" cy="45" r="36" data-dashoffset="40" stroke-dasharray="226" stroke-dashoffset="226" />
+                  </svg>
+                  <span class="radial-label">82%</span>
+                </div>
+                <span class="radial-title">Networks</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FEATURED PROJECTS SECTION -->
+      <section id="projects" class="projects-section nav-anchor section-reveal">
+        <div class="section-header">
+          <div class="section-number">03</div>
+          <h2 class="section-title">Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Featured Project (Large Card) -->
+        <div class="featured-project-container">
+          <h3 class="projects-subtitle">Featured Masterpiece</h3>
+          <div class="featured-project-card glass-card">
+            <div class="featured-image-wrapper">
+              <!-- Placeholder: Replace with actual screenshot of your clearance system -->
+              <img src="assets/projects/clearance-system.svg" alt="Student Clearance System Screenshot" class="featured-image" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=60';">
+              <div class="image-overlay"></div>
+            </div>
+            
+            <div class="featured-content">
+              <span class="project-tag">Major Web Application</span>
+              <h4 class="project-name">1. Student Clearance System</h4>
+              <p class="project-description">
+                A digital clearance management system designed to replace traditional paper-based signing procedures in academic colleges. Allows students to request sign-offs from various administration branches (Registrar, Library, Accounting, Dean) and track clearance progress in real-time. Administrative users gain dedicated dashboards to approve, defer, or flag student files securely.
+              </p>
+              
+              <div class="features-block">
+                <h5>Key Features:</h5>
+                <ul class="features-list">
+                  <li><i class="fa-solid fa-circle-check"></i> Real-time status trackers with percent gauges.</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Role-based dashboards (Admin, Registrar, Student).</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Automated notification triggers for pending queues.</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Encrypted student data management tables.</li>
+                </ul>
+              </div>
+
+              <div class="tech-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+              
+              <div class="project-links">
+                <!-- Placeholder: Add your own links -->
+                <a href="https://github.com/ganirlyxane-blip/BSIT2C-IT223" target="_blank" class="btn btn-small btn-primary" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
+                <a href="#" class="btn btn-small btn-secondary" onclick="alert('Demo server booting up... Please try again later.'); return false;"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Grid Gallery -->
+        <h3 class="projects-subtitle">Academic Projects &amp; Lab Labs</h3>
+        <div class="projects-grid">
+          
+          <!-- Project 2: Banking Login System -->
+          <div class="project-card glass-card">
+            <div class="project-image-container">
+              <!-- Placeholder: Replace with actual screenshot -->
+              <img src="assets/projects/banking-system.svg" alt="Banking Login System Screenshot" class="project-card-image" onerror="this.src='https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500&auto=format&fit=crop&q=60';">
+              <div class="project-image-glow"></div>
+            </div>
+            <div class="project-card-content">
+              <span class="project-tag">Desktop Application</span>
+              <h4 class="project-card-title">2. Banking Login System (Java JFrame)</h4>
+              <p class="project-card-desc">
+                A desktop-based bank terminal authentication interface created in Java Swing. Simulates secure login validation against a database, session timeouts, login history logs, and simple database balance queries.
+              </p>
+              
+              <ul class="card-features">
+                <li><i class="fa-solid fa-circle-notch"></i> Cryptographic hashing for credentials.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> Session tracking and timeout triggers.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> Multi-account verification panels.</li>
+              </ul>
+              
+              <div class="tech-stack">
+                <span>Java</span>
+                <span>Java Swing</span>
+                <span>OOP</span>
+                <span>MySQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/ganirlyxane-blip/BSIT2C-IT223" target="_blank" class="btn btn-small btn-primary" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
+                <a href="#" class="btn btn-small btn-secondary" onclick="alert('Running local desktop jar required for demo.'); return false;"><i class="fa-solid fa-cube"></i> Executable</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Cisco Networking Projects -->
+          <div class="project-card glass-card">
+            <div class="project-image-container">
+              <!-- Placeholder: Replace with actual screenshot -->
+              <img src="assets/projects/networking-project.svg" alt="Cisco Networking Projects Screenshot" class="project-card-image" onerror="this.src='https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=500&auto=format&fit=crop&q=60';">
+              <div class="project-image-glow"></div>
+            </div>
+            <div class="project-card-content">
+              <span class="project-tag">Network Architecture</span>
+              <h4 class="project-card-title">3. Cisco Networking Projects</h4>
+              <p class="project-card-desc">
+                Advanced structural network simulations using Cisco Packet Tracer. Built local area networks (LANs) and wide area network (WAN) connections deploying dynamic routing, network security, and segmentations.
+              </p>
+              
+              <ul class="card-features">
+                <li><i class="fa-solid fa-circle-notch"></i> Routing Protocols: OSPF, RIPv2, and Static.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> VLAN Configuration, DHCP, and Access Control Lists.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> NAT &amp; PAT configuration for WAN simulation.</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span>Cisco Packet Tracer</span>
+                <span>IP Routing</span>
+                <span>OSPF</span>
+                <span>VLAN</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/ganirlyxane-blip/BSIT2C-IT223" target="_blank" class="btn btn-small btn-primary" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> PKT Files</a>
+                <a href="#" class="btn btn-small btn-secondary" onclick="alert('View topology schema in the assets/projects folder.'); return false;"><i class="fa-solid fa-circle-info"></i> Topology Info</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Academic System Projects -->
+          <div class="project-card glass-card">
+            <div class="project-image-container">
+              <!-- Placeholder: Replace with actual screenshot -->
+              <img src="assets/projects/academic-project.svg" alt="Academic System Projects Screenshot" class="project-card-image" onerror="this.src='https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=500&auto=format&fit=crop&q=60';">
+              <div class="project-image-glow"></div>
+            </div>
+            <div class="project-card-content">
+              <span class="project-tag">Database Application</span>
+              <h4 class="project-card-title">4. Academic System Projects</h4>
+              <p class="project-card-desc">
+                An interactive student database system monitoring grades, course enrollments, and profiles. Integrates database tables using normalization rules to achieve optimal performance and data consistency.
+              </p>
+              
+              <ul class="card-features">
+                <li><i class="fa-solid fa-circle-notch"></i> Student and teacher database integration.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> Normalized schemas (3NF) for integrity.</li>
+                <li><i class="fa-solid fa-circle-notch"></i> Dynamic query parameters filter for course grades.</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span>HTML5 / CSS3</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>DB Normalization</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/ganirlyxane-blip/BSIT2C-IT223" target="_blank" class="btn btn-small btn-primary" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Repository</a>
+                <a href="#" class="btn btn-small btn-secondary" onclick="alert('Demo server booting up... Please try again.'); return false;"><i class="fa-solid fa-circle-play"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- RESUME SECTION -->
+      <section id="resume" class="resume-section nav-anchor section-reveal">
+        <div class="section-header">
+          <div class="section-number">05</div>
+          <h2 class="section-title">Resume &amp; CV</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="resume-wrapper">
+          <div class="resume-card glass-card">
+            <div class="card-glow"></div>
+            
+            <div class="resume-split-grid">
+              
+              <!-- Preview Screen -->
+              <div class="resume-preview-panel">
+                <div class="preview-header">
+                  <div class="preview-dot dot-red"></div>
+                  <div class="preview-dot dot-yellow"></div>
+                  <div class="preview-dot dot-green"></div>
+                  <span class="preview-filename">Lyxane_Ganir_Resume.pdf</span>
+                </div>
+                <div class="preview-body">
+                  <!-- Embed SVG mockup of resume -->
+                  <img src="assets/resume-preview.svg" alt="Resume Document Preview" class="resume-preview-img" onerror="this.src='https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=500&auto=format&fit=crop&q=60';">
+                </div>
+              </div>
+              
+              <!-- Download CTA details -->
+              <div class="resume-info-panel">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <h3 class="resume-header">Professional Curriculum Vitae</h3>
+                <p class="resume-desc">
+                  Explore detailed education history, project roles, academic scores, and technical certifications. Download the printable, single-page standard PDF format optimized for Applicant Tracking Systems (ATS) and tech recruiters.
+                </p>
+                <div class="resume-metadata">
+                  <div class="meta-item"><i class="fa-solid fa-file-signature"></i> <span>Size: 154 KB</span></div>
+                  <div class="meta-item"><i class="fa-solid fa-calendar-days"></i> <span>Updated: June 2026</span></div>
+                  <div class="meta-item"><i class="fa-solid fa-user-shield"></i> <span>ATS Compliant layout</span></div>
+                </div>
+                <!-- Placeholder: Make sure resume.pdf is in assets folder -->
+                <a href="assets/resume.pdf" download="Lyxane_Ganir_Resume.pdf" class="btn btn-primary btn-large download-cv-btn">
+                  <i class="fa-solid fa-circle-arrow-down"></i> Download Resume PDF
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="contact-section nav-anchor section-reveal">
+        <div class="section-header">
+          <div class="section-number">06</div>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Cards Column -->
+          <div class="contact-info-cards">
+            
+            <div class="contact-info-card glass-card">
+              <div class="card-glow"></div>
+              <div class="info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+              <div class="info-content">
+                <h4 class="info-title">Email Address</h4>
+                <!-- Placeholder: customize email -->
+                <a href="mailto:lyxane.ganir@example.com" class="info-link">lyxane.ganir@gmail.com</a>
+                <p class="info-sub">Send an email directly. Average response: 24h.</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card glass-card">
+              <div class="card-glow"></div>
+              <div class="info-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+              <div class="info-content">
+                <h4 class="info-title">Phone Number</h4>
+                <!-- Placeholder: customize phone -->
+                <a href="tel:+639000000000" class="info-link">+63 900 000 0000</a>
+                <p class="info-sub">SMS/Call availability: Weekdays 9 AM - 6 PM PST.</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card glass-card">
+              <div class="card-glow"></div>
+              <div class="info-icon"><i class="fa-solid fa-globe"></i></div>
+              <div class="info-content">
+                <h4 class="info-title">Social Networks</h4>
+                <div class="contact-socials">
+                  <!-- Placeholder: customize links -->
+                  <a href="https://github.com/ganirlyxane-blip/BSIT2C-IT223" target="_blank" class="contact-social-btn" aria-label="GitHub Link" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                  <a href="https://linkedin.com" target="_blank" class="contact-social-btn" aria-label="LinkedIn Link" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+                  <a href="https://facebook.com" target="_blank" class="contact-social-btn" aria-label="Facebook Link" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel glass-card">
+            <div class="card-glow"></div>
+            <h3 class="contact-form-title"><i class="fa-solid fa-message"></i> Send Secure Message</h3>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Your Full Name</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-user input-icon"></i>
+                    <input type="text" id="form-name" placeholder="John Doe" required>
+                  </div>
+                </div>
+                
+                <div class="form-group">
+                  <label for="form-email">Your Email Address</label>
+                  <div class="input-wrapper">
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <input type="email" id="form-email" placeholder="johndoe@example.com" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-circle-info input-icon"></i>
+                  <input type="text" id="form-subject" placeholder="Project Inquiry / Job Opportunity" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message Details</label>
+                <div class="input-wrapper text-area-wrapper">
+                  <i class="fa-solid fa-comment-dots input-icon"></i>
+                  <textarea id="form-message" placeholder="Hi Lyxane, I would like to discuss..." rows="5" required></textarea>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary submit-btn" id="form-submit-btn">
+                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+                <span class="spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+              </button>
+
+              <div id="form-feedback" class="form-feedback hidden"></div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Footer Bar -->
+      <footer class="app-footer">
+        <p>Built with <i class="fa-solid fa-heart accent-text"></i> using Semantic HTML5, CSS3, &amp; Vanilla JavaScript.</p>
+        <p class="copyright-mobile">&copy; 2026 Lyxane Ganir. All rights reserved.</p>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- Back To Top Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>

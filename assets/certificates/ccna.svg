@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="cert-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#021f19" />
+      <stop offset="50%" stop-color="#032921" />
+      <stop offset="100%" stop-color="#011612" />
+    </linearGradient>
+
+    <!-- Gold Accent Gradient -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#d97706" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    .border-line { stroke: url(#gold-grad); stroke-width: 4; fill: none; }
+    .inner-border { stroke: #10b981; stroke-width: 1.5; stroke-opacity: 0.5; fill: none; }
+    .header-text { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 16px; font-weight: bold; fill: #10b981; letter-spacing: 3px; text-anchor: middle; }
+    .main-title { font-family: 'Space Grotesk', 'Georgia', serif; font-size: 26px; font-weight: bold; fill: #ffffff; text-anchor: middle; letter-spacing: 2px; }
+    .sub-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; fill: #a7f3d0; text-anchor: middle; letter-spacing: 1px; }
+    .recipient { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 28px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+    .course-title { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 18px; font-weight: bold; fill: #10b981; text-anchor: middle; }
+    .body-text { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; fill: #9ca3af; text-anchor: middle; }
+    .signature-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; fill: #9ca3af; text-anchor: middle; }
+    .signature-name { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 12px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+  </style>
+
+  <!-- Background Paper -->
+  <rect width="600" height="420" rx="10" fill="url(#cert-bg)" />
+  
+  <!-- Borders -->
+  <rect x="15" y="15" width="570" height="390" rx="8" class="border-line" />
+  <rect x="25" y="25" width="550" height="370" rx="6" class="inner-border" />
+
+  <!-- Background Watermark Badge -->
+  <circle cx="300" cy="210" r="80" fill="#10b981" fill-opacity="0.03" />
+  <path d="M260,210 L280,230 L340,170" fill="none" stroke="#10b981" stroke-width="5" stroke-opacity="0.05" stroke-linecap="round" />
+
+  <!-- Cisco Academy Logo Header -->
+  <g transform="translate(300, 60)">
+    <!-- Cisco bars -->
+    <path d="M-30,5 L-30,-5 M-20,10 L-20,-10 M-10,15 L-10,-15 M0,20 L0,-20 M10,15 L10,-15 M20,10 L20,-10 M30,5 L30,-5" stroke="#10b981" stroke-width="3" stroke-linecap="round" filter="url(#glow)" />
+    <text y="35" class="header-text">CISCO NETWORKING ACADEMY</text>
+  </g>
+
+  <!-- Certificate Heading -->
+  <text x="300" y="140" class="main-title">CERTIFICATE OF COMPLETION</text>
+  <text x="300" y="165" class="sub-title">THIS IS PROUDLY PRESENTED TO</text>
+
+  <!-- Name -->
+  <text x="300" y="210" class="recipient" filter="url(#glow)">Lyxane C. Ganir</text>
+  <line x1="150" y1="225" x2="450" y2="225" stroke="url(#gold-grad)" stroke-width="1.5" />
+
+  <!-- Certification Description -->
+  <g transform="translate(0, 245)">
+    <text x="300" y="10" class="body-text">for successfully completing the curriculum and examination requirements for</text>
+    <text x="300" y="32" class="course-title">CCNA: Introduction to Networks (v7.0)</text>
+    <text x="300" y="50" class="body-text">covering LAN/WAN architectures, IPv4/IPv6 subnetting, switch configurations, and network security.</text>
+  </g>
+
+  <!-- Footer Signatures & Date -->
+  <g transform="translate(0, 335)">
+    <!-- Date -->
+    <g transform="translate(130, 0)">
+      <line x1="0" y1="15" x2="100" y2="15" stroke="#10b981" stroke-opacity="0.3" />
+      <text x="50" y="10" class="signature-name">June 2025</text>
+      <text x="50" y="30" class="signature-title">Date Issued</text>
+    </g>
+
+    <!-- Logo Emblem -->
+    <g transform="translate(300, 10)">
+      <circle cx="0" cy="0" r="22" fill="#011612" stroke="url(#gold-grad)" stroke-width="2" />
+      <!-- Star ribbon -->
+      <path d="M-8,15 L-12,30 L0,24 L12,30 L8,15" fill="url(#gold-grad)" />
+      <!-- Gold Star inside -->
+      <path d="M0,-10 L3,-3 L10,-3 L5,2 L7,9 L0,5 L-7,9 L-5,2 L-10,-3 L-3,-3 Z" fill="url(#gold-grad)" />
+    </g>
+
+    <!-- Signature -->
+    <g transform="translate(470, 0)">
+      <line x1="-50" y1="15" x2="50" y2="15" stroke="#10b981" stroke-opacity="0.3" />
+      <!-- Written effect -->
+      <path d="M-30,10 C-15,-10 -5,5 15,-5 C25,-12 35,5 40,0" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" />
+      <text x="0" y="30" class="signature-title">Academy Instructor</text>
+    </g>
+  </g>
+</svg>

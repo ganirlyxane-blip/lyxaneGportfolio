@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 700" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="page-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f3f4f6" />
+    </linearGradient>
+    
+    <!-- Outer Glow -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#022c22" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <style>
+    .cv-text-bold { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-weight: bold; fill: #111827; }
+    .cv-text-regular { font-family: 'Inter', 'Segoe UI', sans-serif; fill: #4b5563; }
+    .accent-header { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-weight: bold; fill: #059669; letter-spacing: 1px; }
+    .dummy-line { fill: #e5e7eb; rx: 2px; }
+    .dummy-line-emerald { fill: #a7f3d0; rx: 2px; }
+  </style>
+
+  <!-- Dark Background Container (Mock Desktop Canvas) -->
+  <rect width="500" height="700" fill="#021c17" />
+  
+  <!-- CV Document Sheet -->
+  <g filter="url(#shadow)" transform="translate(40, 40)">
+    <!-- Document Page Background -->
+    <rect width="420" height="620" rx="4" fill="url(#page-bg)" />
+
+    <!-- Left Accent Column -->
+    <rect width="130" height="620" rx="4" fill="#064e3b" />
+    <path d="M130,0 L130,620" stroke="#10b981" stroke-width="1.5" />
+    
+    <!-- LEFT COLUMN CONTENT (White Text on Dark Green) -->
+    <!-- Profile Circle Mockup -->
+    <circle cx="65" cy="65" r="30" fill="#022c22" stroke="#10b981" stroke-width="2" />
+    <path d="M65,60 A8 8 0 1 0 65,44 A8 8 0 1 0 65,60 Z M53,78 A15 15 0 0 1 77,78 Z" fill="#10b981" />
+
+    <!-- Name & Contact -->
+    <rect x="20" y="115" width="90" height="8" rx="2" fill="#ffffff" />
+    <rect x="25" y="128" width="80" height="5" rx="1" fill="#a7f3d0" />
+    
+    <!-- Contact Info Mock Rows -->
+    <g transform="translate(15, 150)">
+      <!-- Email row -->
+      <circle cx="10" cy="5" r="4" fill="#10b981" />
+      <rect x="22" y="2" width="75" height="5" class="dummy-line-emerald" />
+      <!-- Phone row -->
+      <circle cx="10" cy="18" r="4" fill="#10b981" />
+      <rect x="22" y="15" width="70" height="5" class="dummy-line-emerald" />
+      <!-- Socials row -->
+      <circle cx="10" cy="31" r="4" fill="#10b981" />
+      <rect x="22" y="28" width="75" height="5" class="dummy-line-emerald" />
+    </g>
+
+    <!-- Technical Skills Section (Left side) -->
+    <g transform="translate(15, 215)">
+      <rect x="0" y="0" width="80" height="10" rx="2" fill="#ffffff" />
+      <line x1="0" y1="16" x2="100" y2="16" stroke="#10b981" stroke-width="1" />
+      
+      <!-- Skill list items -->
+      <g transform="translate(0, 25)">
+        <rect x="0" y="0" width="90" height="6" class="dummy-line-emerald" />
+        <rect x="0" y="10" width="40" height="4" fill="#047857" />
+        <rect x="42" y="10" width="48" height="4" fill="#ffffff" fill-opacity="0.3" />
+
+        <rect x="0" y="22" width="80" height="6" class="dummy-line-emerald" />
+        <rect x="0" y="32" width="60" height="4" fill="#047857" />
+        <rect x="62" y="32" width="28" height="4" fill="#ffffff" fill-opacity="0.3" />
+
+        <rect x="0" y="44" width="85" height="6" class="dummy-line-emerald" />
+        <rect x="0" y="54" width="70" height="4" fill="#047857" />
+        <rect x="72" y="54" width="18" height="4" fill="#ffffff" fill-opacity="0.3" />
+
+        <rect x="0" y="66" width="75" height="6" class="dummy-line-emerald" />
+        <rect x="0" y="76" width="55" height="4" fill="#047857" />
+        <rect x="57" y="76" width="23" height="4" fill="#ffffff" fill-opacity="0.3" />
+      </g>
+    </g>
+
+    <!-- Certifications Section (Left side) -->
+    <g transform="translate(15, 340)">
+      <rect x="0" y="0" width="80" height="10" rx="2" fill="#ffffff" />
+      <line x1="0" y1="16" x2="100" y2="16" stroke="#10b981" stroke-width="1" />
+      
+      <g transform="translate(0, 25)">
+        <!-- CCNA -->
+        <circle cx="5" cy="5" r="3" fill="#10b981" />
+        <rect x="15" y="2" width="80" height="6" class="dummy-line-emerald" />
+        <!-- Seminar -->
+        <circle cx="5" cy="18" r="3" fill="#10b981" />
+        <rect x="15" y="15" width="85" height="6" class="dummy-line-emerald" />
+        <!-- Training -->
+        <circle cx="5" cy="31" r="3" fill="#10b981" />
+        <rect x="15" y="28" width="70" height="6" class="dummy-line-emerald" />
+      </g>
+    </g>
+
+
+    <!-- RIGHT COLUMN CONTENT (Dark Gray Text on Off-White) -->
+    <g transform="translate(150, 30)">
+      
+      <!-- Name Header -->
+      <text x="0" y="20" class="cv-text-bold" font-size="20" fill="#064e3b">LYXANE C. GANIR</text>
+      <text x="0" y="38" class="cv-text-regular" font-size="11" fill="#10b981" font-weight="bold" letter-spacing="1.5px">INFORMATION TECHNOLOGY PROFESSIONAL</text>
+      
+      <!-- Education Section -->
+      <g transform="translate(0, 60)">
+        <text x="0" y="12" class="accent-header" font-size="11">EDUCATION</text>
+        <line x1="0" y1="18" x2="250" y2="18" stroke="#059669" stroke-width="1.5" />
+        
+        <!-- Degree 1 -->
+        <g transform="translate(0, 28)">
+          <rect x="0" y="0" width="180" height="8" rx="2" fill="#111827" />
+          <rect x="0" y="13" width="140" height="6" rx="2" class="dummy-line" />
+          <rect x="0" y="24" width="220" height="5" class="dummy-line" />
+          <!-- Dates -->
+          <rect x="200" y="0" width="50" height="6" rx="2" fill="#4b5563" />
+        </g>
+      </g>
+
+      <!-- Projects Section -->
+      <g transform="translate(0, 160)">
+        <text x="0" y="12" class="accent-header" font-size="11">ACADEMIC &amp; TECH PROJECTS</text>
+        <line x1="0" y1="18" x2="250" y2="18" stroke="#059669" stroke-width="1.5" />
+        
+        <!-- Project 1 -->
+        <g transform="translate(0, 28)">
+          <rect x="0" y="0" width="150" height="8" rx="2" fill="#111827" />
+          <rect x="0" y="12" width="240" height="5" class="dummy-line" />
+          <rect x="0" y="21" width="230" height="5" class="dummy-line" />
+        </g>
+
+        <!-- Project 2 -->
+        <g transform="translate(0, 68)">
+          <rect x="0" y="0" width="140" height="8" rx="2" fill="#111827" />
+          <rect x="0" y="12" width="240" height="5" class="dummy-line" />
+          <rect x="0" y="21" width="210" height="5" class="dummy-line" />
+        </g>
+        
+        <!-- Project 3 -->
+        <g transform="translate(0, 108)">
+          <rect x="0" y="0" width="160" height="8" rx="2" fill="#111827" />
+          <rect x="0" y="12" width="240" height="5" class="dummy-line" />
+          <rect x="0" y="21" width="235" height="5" class="dummy-line" />
+        </g>
+      </g>
+
+      <!-- Career Objective -->
+      <g transform="translate(0, 315)">
+        <text x="0" y="12" class="accent-header" font-size="11">CAREER OBJECTIVE</text>
+        <line x1="0" y1="18" x2="250" y2="18" stroke="#059669" stroke-width="1.5" />
+        
+        <g transform="translate(0, 28)">
+          <rect x="0" y="0" width="250" height="5" class="dummy-line" />
+          <rect x="0" y="9" width="240" height="5" class="dummy-line" />
+          <rect x="0" y="18" width="245" height="5" class="dummy-line" />
+          <rect x="0" y="27" width="150" height="5" class="dummy-line" />
+        </g>
+      </g>
+      
+      <!-- Accomplishments -->
+      <g transform="translate(0, 400)">
+        <text x="0" y="12" class="accent-header" font-size="11">KEY ACCOMPLISHMENTS</text>
+        <line x1="0" y1="18" x2="250" y2="18" stroke="#059669" stroke-width="1.5" />
+        
+        <g transform="translate(0, 28)">
+          <circle cx="5" cy="4" r="3" fill="#059669" />
+          <rect x="15" y="1" width="230" height="6" class="dummy-line" />
+          
+          <circle cx="5" cy="18" r="3" fill="#059669" />
+          <rect x="15" y="15" width="220" height="6" class="dummy-line" />
+
+          <circle cx="5" cy="32" r="3" fill="#059669" />
+          <rect x="15" y="29" width="235" height="6" class="dummy-line" />
+        </g>
+      </g>
+
+    </g>
+
+  </g>
+</svg>

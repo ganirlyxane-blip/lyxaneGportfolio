@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="cert-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#021f24" />
+      <stop offset="50%" stop-color="#012b1d" />
+      <stop offset="100%" stop-color="#091d1e" />
+    </linearGradient>
+
+    <!-- Cyan/Green Gradient -->
+    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    .border-line { stroke: url(#cyber-grad); stroke-width: 4; fill: none; }
+    .inner-border { stroke: #06b6d4; stroke-width: 1.5; stroke-opacity: 0.4; fill: none; }
+    .header-text { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 15px; font-weight: bold; fill: #06b6d4; letter-spacing: 4px; text-anchor: middle; }
+    .main-title { font-family: 'Space Grotesk', 'Georgia', serif; font-size: 24px; font-weight: bold; fill: #ffffff; text-anchor: middle; letter-spacing: 2px; }
+    .sub-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; fill: #a7f3d0; text-anchor: middle; letter-spacing: 2px; }
+    .recipient { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 26px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+    .course-title { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 16px; font-weight: bold; fill: #06b6d4; text-anchor: middle; }
+    .body-text { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; fill: #9ca3af; text-anchor: middle; }
+    .signature-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10px; fill: #9ca3af; text-anchor: middle; }
+    .signature-name { font-family: 'Space Grotesk', 'Segoe UI', sans-serif; font-size: 12px; font-weight: bold; fill: #ffffff; text-anchor: middle; }
+  </style>
+
+  <!-- Background Paper -->
+  <rect width="600" height="420" rx="10" fill="url(#cert-bg)" />
+  
+  <!-- Borders -->
+  <rect x="15" y="15" width="570" height="390" rx="8" class="border-line" />
+  <rect x="25" y="25" width="550" height="370" rx="6" class="inner-border" />
+
+  <!-- Background Watermark -->
+  <g opacity="0.04" fill="#06b6d4">
+    <!-- Stylized network connections -->
+    <circle cx="300" cy="210" r="6" />
+    <circle cx="240" cy="170" r="4" />
+    <circle cx="360" cy="170" r="4" />
+    <circle cx="240" cy="250" r="4" />
+    <circle cx="360" cy="250" r="4" />
+    <line x1="300" y1="210" x2="240" y2="170" stroke="#06b6d4" stroke-width="2" />
+    <line x1="300" y1="210" x2="360" y2="170" stroke="#06b6d4" stroke-width="2" />
+    <line x1="300" y1="210" x2="240" y2="250" stroke="#06b6d4" stroke-width="2" />
+    <line x1="300" y1="210" x2="360" y2="250" stroke="#06b6d4" stroke-width="2" />
+  </g>
+
+  <!-- Logo Header -->
+  <g transform="translate(300, 60)">
+    <!-- Globe/Network ring -->
+    <circle cx="0" cy="-5" r="15" fill="none" stroke="#06b6d4" stroke-width="2" filter="url(#glow)" />
+    <path d="M-15,-5 L15,-5 M-10,-12 L10,-12 M-10,2 L10,2" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+    <text y="35" class="header-text">PHILIPPINES DEVFEST &amp; IT ASSEMBLY</text>
+  </g>
+
+  <!-- Certificate Heading -->
+  <text x="300" y="140" class="main-title">CERTIFICATE OF PARTICIPATION</text>
+  <text x="300" y="165" class="sub-title">THIS ACKNOWLEDGES THE CONTRIBUTION OF</text>
+
+  <!-- Name -->
+  <text x="300" y="210" class="recipient" filter="url(#glow)">Lyxane C. Ganir</text>
+  <line x1="150" y1="225" x2="450" y2="225" stroke="url(#cyber-grad)" stroke-width="1.5" />
+
+  <!-- Certification Description -->
+  <g transform="translate(0, 245)">
+    <text x="300" y="10" class="body-text">for active participation as attendee and delegate in the technical seminar sessions on</text>
+    <text x="300" y="32" class="course-title">DevSecOps: Next-Generation Cloud Implementations</text>
+    <text x="300" y="50" class="body-text">held in Manila, Philippines, addressing containers, Docker workflow, web cybersecurity, and automation.</text>
+  </g>
+
+  <!-- Footer Signatures & Date -->
+  <g transform="translate(0, 335)">
+    <!-- Date -->
+    <g transform="translate(130, 0)">
+      <line x1="0" y1="15" x2="100" y2="15" stroke="#06b6d4" stroke-opacity="0.3" />
+      <text x="50" y="10" class="signature-name">October 2025</text>
+      <text x="50" y="30" class="signature-title">Date Held</text>
+    </g>
+
+    <!-- Logo Emblem -->
+    <g transform="translate(300, 10)">
+      <polygon points="0,-18 16,-8 16,10 0,20 -16,10 -16,-8" fill="#011c16" stroke="url(#cyber-grad)" stroke-width="2" />
+      <text y="5" font-family="Space Grotesk" font-size="12" fill="#06b6d4" text-anchor="middle" font-weight="bold">DF</text>
+    </g>
+
+    <!-- Signature -->
+    <g transform="translate(470, 0)">
+      <line x1="-50" y1="15" x2="50" y2="15" stroke="#06b6d4" stroke-opacity="0.3" />
+      <!-- Signature line -->
+      <path d="M-25,5 C-10,25 0,-15 20,5 C30,-5 35,15 45,0" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-linecap="round" />
+      <text x="0" y="30" class="signature-title">Event Organizer Chairman</text>
+    </g>
+  </g>
+</svg>
